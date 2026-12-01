@@ -8,16 +8,20 @@
 </head>
 <body>
 <?php if (!empty($_SESSION['usuario_id'])): ?>
-    <nav>
-        <a href="index.php">Produtos</a>
-        <a href="produto.php">Novo produto</a>
-        <a href="historico.php">Histórico</a>
-        <form method="post" action="logout.php">
-            <?= campo_csrf() ?>
-            <span><?= e($_SESSION['usuario']) ?></span>
-            <button type="submit">Sair</button>
-        </form>
-    </nav>
+    <header>
+        <nav>
+            <div class="nav-links">
+                <a href="index.php">Produtos</a>
+                <a href="produto.php">Novo produto</a>
+                <a href="historico.php">Histórico</a>
+            </div>
+            <form method="post" action="logout.php">
+                <?= campo_csrf() ?>
+                <span><?= e($_SESSION['usuario']) ?></span>
+                <button type="submit">Sair</button>
+            </form>
+        </nav>
+    </header>
 <?php endif; ?>
 <main>
     <h1><?= e($titulo) ?></h1>

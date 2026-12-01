@@ -1,3 +1,354 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
 body {
-    background-color:plum
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background-color: #ede4d3;
+    color: #141414;
+    line-height: 1.5;
+}
+
+/* Cabeçalho imponente em vinho com linha preta */
+header nav {
+    background-color: #5a1626;
+    border-bottom: 2px solid #141414;
+    padding: 14px 28px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 18px;
+    flex-wrap: wrap;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+header nav a {
+    text-decoration: none;
+    color: #faf5eb;
+    font-weight: 600;
+    font-size: 0.95rem;
+    letter-spacing: 0.02em;
+    padding: 7px 14px;
+    border: 1px solid transparent;
+    border-radius: 4px;
+    transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+
+header nav a:hover {
+    background-color: #faf5eb;
+    color: #141414;
+    border-color: #141414;
+}
+
+header nav form {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+header nav form span {
+    font-size: 0.9rem;
+    color: #f2e8d5;
+    font-weight: 600;
+}
+
+header nav form button {
+    background-color: #faf5eb;
+    color: #141414;
+    border: 1.5px solid #141414;
+    padding: 6px 14px;
+    border-radius: 4px;
+    font-size: 0.85rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+header nav form button:hover {
+    background-color: #141414;
+    color: #faf5eb;
+}
+
+/* Área principal */
+main {
+    max-width: 1120px;
+    margin: 36px auto;
+    padding: 0 24px;
+}
+
+main > h1 {
+    font-size: 2rem;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    color: #48101d;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #141414;
+    margin-bottom: 14px;
+}
+
+.subtexto,
+.resumo-produto,
+.dica-form {
+    color: #3a2d2d;
+    font-size: 0.92rem;
+    margin-bottom: 16px;
+}
+
+.resumo-produto strong,
+.nome-item {
+    font-weight: 700;
+    color: #141414;
+}
+
+/* Caixa vazia */
+.caixa-vazia {
+    background-color: #faf6ee;
+    border: 2px solid #141414;
+    border-radius: 6px;
+    padding: 24px;
+    box-shadow: 4px 4px 0 #141414;
+}
+
+.caixa-vazia a {
+    color: #5a1626;
+    font-weight: 700;
+}
+
+/* Avisos */
+.aviso {
+    padding: 13px 18px;
+    border: 1.5px solid #141414;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    font-size: 0.92rem;
+    font-weight: 600;
+    background-color: #faf6ee;
+    color: #141414;
+}
+
+.aviso.sucesso {
+    background-color: #f4ecdc;
+    border-left: 6px solid #5a1626;
+}
+
+.aviso.erro {
+    background-color: #f6e1e4;
+    border-left: 6px solid #141414;
+    color: #48101d;
+}
+
+/* Formulários */
+.login-box {
+    max-width: 420px;
+    margin: 36px auto;
+}
+
+.formulario {
+    background-color: #faf6ee;
+    border: 2px solid #141414;
+    border-radius: 6px;
+    padding: 28px;
+    box-shadow: 5px 5px 0 #141414;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.formulario label {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: #141414;
+}
+
+.formulario input,
+.formulario select {
+    padding: 10px 12px;
+    border: 1.5px solid #141414;
+    border-radius: 4px;
+    font-size: 0.95rem;
+    color: #141414;
+    background-color: #ffffff;
+}
+
+.formulario input:focus,
+.formulario select:focus {
+    outline: none;
+    border-color: #5a1626;
+    box-shadow: 0 0 0 3px rgba(90, 22, 38, 0.2);
+}
+
+.formulario button {
+    margin-top: 6px;
+    padding: 11px 18px;
+    background-color: #5a1626;
+    color: #faf5eb;
+    border: 1.5px solid #141414;
+    border-radius: 4px;
+    font-size: 0.95rem;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    cursor: pointer;
+    transition: background-color 0.15s ease;
+}
+
+.formulario button:hover {
+    background-color: #3c0c18;
+}
+
+/* Tabela com linhas pretas */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #faf6ee;
+    border: 2px solid #141414;
+    border-radius: 6px;
+    overflow: hidden;
+    box-shadow: 5px 5px 0 #141414;
+}
+
+th,
+td {
+    padding: 14px 18px;
+    border-bottom: 1px solid #141414;
+    border-right: 1px solid #cbbda6;
+    text-align: left;
+    vertical-align: middle;
+}
+
+th:last-child,
+td:last-child {
+    border-right: none;
+}
+
+th {
+    background-color: #5a1626;
+    color: #faf5eb;
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    border-bottom: 2px solid #141414;
+}
+
+tbody tr {
+    background-color: #faf6ee;
+    transition: background-color 0.12s ease;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f1e8d8;
+}
+
+tbody tr:hover {
+    background-color: #e6dac4;
+}
+
+tbody tr:last-child td {
+    border-bottom: none;
+}
+
+tr.baixo {
+    background-color: #f5e2e5;
+}
+
+.badge-alerta {
+    display: inline-block;
+    margin-left: 8px;
+    padding: 3px 9px;
+    font-size: 0.76rem;
+    font-weight: 700;
+    color: #faf5eb;
+    background-color: #5a1626;
+    border: 1px solid #141414;
+    border-radius: 3px;
+    text-transform: lowercase;
+}
+
+/* Ações da tabela */
+td.acoes {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+td.acoes a {
+    color: #141414;
+    background-color: #ede2ce;
+    border: 1px solid #141414;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.86rem;
+    padding: 5px 10px;
+    border-radius: 4px;
+    transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+td.acoes a:hover {
+    background-color: #5a1626;
+    color: #faf5eb;
+}
+
+td.acoes form {
+    display: inline;
+}
+
+button.perigo {
+    background-color: #141414;
+    color: #faf5eb;
+    border: 1px solid #141414;
+    padding: 5px 11px;
+    border-radius: 4px;
+    font-size: 0.84rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+button.perigo:hover {
+    background-color: #7a172e;
+    color: #ffffff;
+}
+
+/* Etiquetas do histórico */
+.tipo-mov {
+    display: inline-block;
+    padding: 3px 10px;
+    border: 1px solid #141414;
+    border-radius: 3px;
+    font-size: 0.78rem;
+    font-weight: 700;
+}
+
+.tipo-mov.entrada {
+    background-color: #e4dac7;
+    color: #141414;
+}
+
+.tipo-mov.saida {
+    background-color: #5a1626;
+    color: #faf5eb;
+}
+
+/* Rodapé */
+footer {
+    max-width: 1120px;
+    margin: 36px auto 24px;
+    padding: 14px 24px 0;
+    border-top: 1.5px solid #141414;
+    color: #3a2d2d;
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-align: center;
 }

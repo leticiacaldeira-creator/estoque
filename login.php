@@ -31,15 +31,17 @@ $titulo = 'Entrar';
 require __DIR__ . '/includes/header.php';
 ?>
 
-<form method="post" class="formulario">
-    <?= campo_csrf() ?>
-    <label>Usuário
-        <input type="text" name="usuario" value="<?= e(post('usuario')) ?>" required autofocus>
-    </label>
-    <label>Senha
-        <input type="password" name="senha" required>
-    </label>
-    <button type="submit">Entrar</button>
-</form>
+<div class="login-box">
+    <form method="post" class="formulario">
+        <?= campo_csrf() ?>
+        <label>Usuário
+            <input type="text" name="usuario" value="<?= e(post('usuario')) ?>" required autofocus>
+        </label>
+        <label>Senha
+            <input type="password" name="senha" required>
+        </label>
+        <button type="submit">Entrar</button>
+    </form>
+</div>
 
 <?php require __DIR__ . '/includes/footer.php'; ?>

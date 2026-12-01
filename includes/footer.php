@@ -1,5 +1,7 @@
 </main>
 
-   <footer></footer>
+<footer>
+    <p>Controle de Estoque</p>
+</footer>
 </body>
 </html>
